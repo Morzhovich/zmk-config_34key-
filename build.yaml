@@ -17,4 +17,12 @@
 #     cmake-args: -DCONFIG_ZMK_STUDIO=y
 #     artifact-name: corne_left_with_studio
 #
----
+include:
+  - board: xiao_ble//zmk
+    shield: forager_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: forager_left_studio
+  - board: xiao_ble//zmk
+    shield: forager_right
+    artifact-name: forager_right
