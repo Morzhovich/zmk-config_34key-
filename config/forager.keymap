@@ -59,30 +59,31 @@
 
         combo_f7 {
             timeout-ms = <35>;
-            key-positions = <0 1 31>; /* F1 + F2 на слое 1 */
+            key-positions = <0 1>; /* F1 + F2 на слое 1 */
             bindings = <&kp F7>;
-            layers = <L_SYM>;
+            layers = <1>;
         };
 
         combo_f8 {
             timeout-ms = <35>;
-            key-positions = <1 2 31>; /* F2 + F3 на слое 1 */
+            key-positions = <1 2>; /* F2 + F3 на слое 1 */
             bindings = <&kp F8>;
-            layers = <L_SYM>;
+            layers = <1>;
         };
 
         combo_f6 {
             timeout-ms = <35>;
-            key-positions = <3 4 31>; /* F4 + F5 на слое 1 */
+            key-positions = <3 4>; /* F4 + F5 на слое 1 */
             bindings = <&kp F6>;
-            layers = <L_SYM>;
+            layers = <1>;
         };
 
         /* Правая сторона (закрывает Х, Ъ, Э, \, Del) */
 
         Delete01 {
             bindings = <&kp DELETE>;
-            key-positions = <13 12 31>;
+            key-positions = <13 12>;
+            layers = <1>;
         };
 
         Del02 {
@@ -92,7 +93,8 @@
 
         Five {
             bindings = <&kp N5>;
-            key-positions = <14 13 31>;
+            key-positions = <14 13>;
+            layers = <1>;
         };
 
         Enter {
