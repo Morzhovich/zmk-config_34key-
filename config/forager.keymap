@@ -99,6 +99,21 @@
             bindings = <&kp KP_ENTER>;
             key-positions = <29 28>;
         };
+
+        L_Bracket {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <6 7>;
+        };
+
+        R_Bracket {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <7 8>;
+        };
+
+        Quote {
+            bindings = <&kp SINGLE_QUOTE>;
+            key-positions = <18 19>;
+        };
     };
 
     keymap {
