@@ -115,6 +115,11 @@
             key-positions = <8 9>;
             layers = <1>;
         };
+
+        win {
+            bindings = <&kp LEFT_GUI>;
+            key-positions = <31 30>;
+        };
     };
 
     keymap {
